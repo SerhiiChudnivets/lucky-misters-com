@@ -1,0 +1,308 @@
+{
+  "name": "lucky-misters.com",
+  "site_name": "lucky-misters.com",
+  "html_head": "",
+  "template": "tupchiy",
+  "language_code": "en",
+  "allow_indexing": false,
+  "redirect_404s_to_homepage": true,
+  "use_www_version": false,
+  "breadcrumbs": true,
+  "content": "<p></p>",
+  "pages": [
+    {
+      "id": 276,
+      "title": "Kiki Casino",
+      "slug": "en-gb",
+      "content": "<p></p>",
+      "seoTitle": "lucky-misters.com",
+      "seoDescription": "",
+      "htmlHead": "",
+      "gptPrompt": "",
+      "heroTitle": "Kiki Casino UK",
+      "heroSubtitle": "WELCOME TO NIGHT CITY",
+      "heroBadge": "Kiki Casino – Weekly Cashback Up to 15%",
+      "ctaText": "Get Bonus",
+      "tagline": "675% UP TO £15,000 + 1,050 FREE SPINS",
+      "heroImage": "",
+      "template": "homepage",
+      "isHomepage": false,
+      "order": 0,
+      "lang": "en-GB",
+      "faqTitle": "FAQ",
+      "popupText": "£15,000 + 1,050 FS",
+      "popupLogo": "",
+      "sections": null,
+      "slots": [
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        }
+      ],
+      "bonuses": [
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        },
+        {
+          "link": "/play/",
+          "logo": "",
+          "name": "",
+          "Name": ""
+        }
+      ],
+      "faq": [],
+      "globalSlotSetId": null,
+      "globalReviewSetId": null,
+      "websiteId": 302,
+      "createdAt": {},
+      "updatedAt": {},
+      "globalSlotSet": null,
+      "globalReviewSet": null,
+      "popup_text": "£15,000 + 1,050 FS",
+      "hero_title": "Kiki Casino UK",
+      "hero_subtitle": "WELCOME TO NIGHT CITY",
+      "seo_title": "lucky-misters.com",
+      "faq_title": "FAQ",
+      "hero_badge": "Kiki Casino – Weekly Cashback Up to 15%",
+      "cta_text": "Get Bonus"
+    }
+  ],
+  "faq_schema": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": ""
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": ""
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": ""
+        }
+      }
+    ]
+  },
+  "seo_description": null,
+  "redirect_site": null,
+  "hero_title": "Kiki Casino UK",
+  "hero_subtitle": "WELCOME TO NIGHT CITY",
+  "hero_badge": "Kiki Casino – Weekly Cashback Up to 15%",
+  "cta_text": "Get Bonus",
+  "tagline": "675% UP TO £15,000 + 1,050 FREE SPINS",
+  "features_list": null,
+  "footer_text": "© 2026. Kiki Casino. All rights reserved.",
+  "popup_text": "£15,000 + 1,050 FS",
+  "faq_title": "FAQ",
+  "login_text": "Log In",
+  "register_text": "Sign Up",
+  "slots_title": "Popular Slots at Kiki Casino",
+  "bonus_title": "Welcome Pack and Regular Rewards",
+  "get_bonus_btn_text": "Sign Up",
+  "redirect_link": "/play/",
+  "home_name": "Kiki Casino",
+  "subdomains": null,
+  "accent_color": "#e8e8e8",
+  "main_background": "#0F0F0F",
+  "secondary_background": "#141414",
+  "button_background": "#FF014D",
+  "button_text_color": "#060606",
+  "text_color": "#FFFFFF",
+  "color_highlight_text": "#D1A440",
+  "color_main_btn_text": "#060606",
+  "cta_background": "#FF014D",
+  "logo": null,
+  "popup_logo": null,
+  "main_background_img": null,
+  "header_menu": [
+    {
+      "link": "/play/",
+      "label": "Bonus & Promo Codes",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Slots",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Payments",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "FAQ",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Login",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_menu": [
+    {
+      "link": "/play/",
+      "label": "Terms & Conditions",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Privacy Policy",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Payments & Withdrawals",
+      "submenu": [],
+      "openInNewTab": false
+    },
+    {
+      "link": "/play/",
+      "label": "Responsible Play",
+      "submenu": [],
+      "openInNewTab": false
+    }
+  ],
+  "footer_images": [
+    {
+      "link": "/play/",
+      "image": "/uploads/bbf15b10671656850b4a6181ada2f5e0.webp",
+      "image_alt": "18+"
+    },
+    {
+      "link": "https://www.gamcare.org.uk/",
+      "image": "/uploads/1bfe3b454cda5ccf482e868ba2dfdc15.webp",
+      "image_alt": "gamcare"
+    }
+  ],
+  "Slots": [
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    }
+  ],
+  "Bonuses": [
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    },
+    {
+      "link": "/play/",
+      "logo": "",
+      "name": "",
+      "Name": ""
+    }
+  ],
+  "Reviews": null,
+  "FAQ": [
+    {
+      "answer": "",
+      "question": ""
+    },
+    {
+      "answer": "",
+      "question": ""
+    },
+    {
+      "answer": "",
+      "question": ""
+    }
+  ],
+  "url": "lucky-misters.com",
+  "_generated_at": "2026-12-10T12:07:52.872Z",
+  "_version": "1.0.0",
+  "_last_deploy": "2026-12-10T12:07:57.390Z",
+  "_deploy_trigger": "j2kti9"
+}
