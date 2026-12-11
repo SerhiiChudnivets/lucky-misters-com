@@ -36,53 +36,56 @@
       "slots": [
         {
           "link": "/play/",
-          "logo": "",
-          "name": "Coins of Thunder: Hold and Win",
-          "Name": "Coins of Thunder: Hold and Win"
+          "logo": "/uploads/BIG-BARRELS-BUFFALO.webp",
+          "name": "BIG BARRELS BUFFALO",
+          "Name": "BIG BARRELS BUFFALO"
         },
         {
           "link": "/play/",
-          "logo": "",
-          "name": "Thunder Coins XXL: Multicoin",
-          "Name": "Thunder Coins XXL: Multicoin"
+          "logo": "/uploads/money-bunny-show.webp",
+          "name": "MONEY BUNNY SHOW",
+          "Name": "MONEY BUNNY SHOW"
         },
         {
           "link": "/play/",
-          "logo": "",
-          "name": "Diamond Strike XXL: Hold and Win",
-          "Name": "Diamond Strike XXL: Hold and Win"
+          "logo": "/uploads/RUSH-FEVER-S-DELUXE-SE.webp",
+          "name": "777 RUSH FEVER",
+          "Name": "777 RUSH FEVER"
         },
         {
           "link": "/play/",
-          "logo": "",
-          "name": "3 Coin Volcanoes",
-          "Name": "3 Coin Volcanoes"
+          "logo": "/uploads/the-gem-master.webp",
+          "name": "THR GEM MASTER",
+          "Name": "THR GEM MASTER"
         }
       ],
       "bonuses": [
         {
           "link": "/play/",
-          "logo": "",
+          "logo": "/uploads/c680fd598c4a22c2669e1eaee07a310b.webp",
           "name": "500% + 500 FS Welcome Package",
-          "Name": "500% + 500 FS Welcome Package"
+          "Name": "500% + 500 FS Welcome Package",
+          "logo_alt": "cashback bonus"
         },
         {
           "link": "/play/",
-          "logo": "",
+          "logo": "/uploads/b4aae2a1416f6c7de83050e0ebf204c1.webp",
           "name": "100% Sports Welcome Bonus",
           "Name": "100% Sports Welcome Bonus"
         },
         {
           "link": "/play/",
-          "logo": "",
+          "logo": "/uploads/5e2e87c3b1cf5f5e112f42ca7a93a7f4.webp",
           "name": "Happy Week Lottery – £12,500 Prize Pool",
-          "Name": "Happy Week Lottery – £12,500 Prize Pool"
+          "Name": "Happy Week Lottery – £12,500 Prize Pool",
+          "logo_alt": "Welcome Bonus"
         },
         {
           "link": "/play/",
-          "logo": "",
+          "logo": "/uploads/4387701e32901123b88b30c38d2695b0.webp",
           "name": "Leaderboard – £19,000 in Prizes",
-          "Name": "Leaderboard – £19,000 in Prizes"
+          "Name": "Leaderboard – £19,000 in Prizes",
+          "logo_alt": "Weekly Bonus"
         }
       ],
       "faq": [],
@@ -262,53 +265,56 @@
   "Slots": [
     {
       "link": "/play/",
-      "logo": "",
-      "name": "Coins of Thunder: Hold and Win",
-      "Name": "Coins of Thunder: Hold and Win"
+      "logo": "/uploads/BIG-BARRELS-BUFFALO.webp",
+      "name": "BIG BARRELS BUFFALO",
+      "Name": "BIG BARRELS BUFFALO"
     },
     {
       "link": "/play/",
-      "logo": "",
-      "name": "Thunder Coins XXL: Multicoin",
-      "Name": "Thunder Coins XXL: Multicoin"
+      "logo": "/uploads/money-bunny-show.webp",
+      "name": "MONEY BUNNY SHOW",
+      "Name": "MONEY BUNNY SHOW"
     },
     {
       "link": "/play/",
-      "logo": "",
-      "name": "Diamond Strike XXL: Hold and Win",
-      "Name": "Diamond Strike XXL: Hold and Win"
+      "logo": "/uploads/RUSH-FEVER-S-DELUXE-SE.webp",
+      "name": "777 RUSH FEVER",
+      "Name": "777 RUSH FEVER"
     },
     {
       "link": "/play/",
-      "logo": "",
-      "name": "3 Coin Volcanoes",
-      "Name": "3 Coin Volcanoes"
+      "logo": "/uploads/the-gem-master.webp",
+      "name": "THR GEM MASTER",
+      "Name": "THR GEM MASTER"
     }
   ],
   "Bonuses": [
     {
       "link": "/play/",
-      "logo": "",
+      "logo": "/uploads/c680fd598c4a22c2669e1eaee07a310b.webp",
       "name": "500% + 500 FS Welcome Package",
-      "Name": "500% + 500 FS Welcome Package"
+      "Name": "500% + 500 FS Welcome Package",
+      "logo_alt": "cashback bonus"
     },
     {
       "link": "/play/",
-      "logo": "",
+      "logo": "/uploads/b4aae2a1416f6c7de83050e0ebf204c1.webp",
       "name": "100% Sports Welcome Bonus",
       "Name": "100% Sports Welcome Bonus"
     },
     {
       "link": "/play/",
-      "logo": "",
+      "logo": "/uploads/5e2e87c3b1cf5f5e112f42ca7a93a7f4.webp",
       "name": "Happy Week Lottery – £12,500 Prize Pool",
-      "Name": "Happy Week Lottery – £12,500 Prize Pool"
+      "Name": "Happy Week Lottery – £12,500 Prize Pool",
+      "logo_alt": "Welcome Bonus"
     },
     {
       "link": "/play/",
-      "logo": "",
+      "logo": "/uploads/4387701e32901123b88b30c38d2695b0.webp",
       "name": "Leaderboard – £19,000 in Prizes",
-      "Name": "Leaderboard – £19,000 in Prizes"
+      "Name": "Leaderboard – £19,000 in Prizes",
+      "logo_alt": "Weekly Bonus"
     }
   ],
   "Reviews": null,
@@ -335,8 +341,8 @@
     }
   ],
   "url": "lucky-misters.com",
-  "_generated_at": "2026-12-11T11:42:42.874Z",
+  "_generated_at": "2026-12-11T11:52:40.494Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-11T11:42:43.592Z",
-  "_deploy_trigger": "c49gam"
+  "_last_deploy": "2026-12-11T11:52:41.104Z",
+  "_deploy_trigger": "4wmsix"
 }
